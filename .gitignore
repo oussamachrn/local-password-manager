@@ -1,2 +1,4 @@
 guide/
 migration/
+__pycache__/
+*.pyc
